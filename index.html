@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Typing Rhythm Coach</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="tag">January 3, 2025</p>
+      <h1>Typing Rhythm Coach</h1>
+      <p>Type the passage with a steady pace and track speed, accuracy, and flow.</p>
+    </header>
+
+    <section class="stats">
+      <span id="timer">Time: 0s</span>
+      <span id="wpm">WPM: 0</span>
+      <span id="accuracy">Accuracy: 100%</span>
+      <span id="streak">Streak: 0</span>
+    </section>
+
+    <section class="controls">
+      <button id="newPassage">New Passage</button>
+      <button id="reset">Reset</button>
+      <label>
+        Difficulty
+        <select id="difficulty">
+          <option value="easy">Easy</option>
+          <option value="normal" selected>Normal</option>
+          <option value="hard">Hard</option>
+        </select>
+      </label>
+    </section>
+
+    <p id="passage" class="passage"></p>
+    <textarea id="input" rows="6" placeholder="Start typing here..."></textarea>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
